@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Hassan Ejaz — Computer Science undergraduate at City St George's, University of London" width="100%" />
+<img src="assets/banner.svg" alt="Hassan Ejaz — Computer Science undergraduate" width="100%" />
 
 <br />
 
