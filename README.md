@@ -26,6 +26,7 @@ I'm a Computer Science undergraduate at **City St George's, University of London
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
+| **[Keystone](https://github.com/hass-nation/keystone-agent)** | Staged agent harness for a long-horizon engineering benchmark: survey, plan, build, verify and repair, with document parsing and deliverable building in the harness container | Python · WebSocket · LLM agents |
 | **[Document Intelligence Agent](https://github.com/hass-nation/agentic-rag-and-automated-eval-sys)** | Agentic RAG over table-heavy filings: hybrid dense + BM25 retrieval, cross-encoder reranking, a bounded self-correction loop, citations checked against the retrieved pages and an ablation benchmark that reports what each stage buys | Python · LangGraph · Qdrant · FastAPI |
 | **[LOB Lab](https://github.com/hass-nation/lob-lab)** | Limit-order-book laboratory: exact-decimal matching engine, deterministic replay, execution analytics and a Gymnasium task for agent experiments | Python · pytest · Actions |
 | **[Hadwiger–Nelson](https://github.com/hass-nation/hadwiger-nelson-progress)** | A 509-vertex, 2,241-edge unit-distance graph, verified with exact geometry, a DRAT refutation of 4-colourability and a proper 5-colouring | Python · DRAT |
