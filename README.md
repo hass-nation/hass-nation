@@ -16,6 +16,7 @@ I like building things where you can check the answer: an order book where every
 - **[Latch](https://github.com/hass-nation/latch-protocol)**: fixed-term lending on Cardano, where no one holds the funds.
 - **[Second Opinion](https://github.com/hass-nation/second-opinion)**: four agents argue about a claim before you get an answer. Built at NERDCONF.
 - **[ProofLingo](https://github.com/Theanesh-J/IceBeak_AI)**: localises UK product listings for Germany and flags claims with no evidence. Came 2nd at the IEEE Hackathon, Nov 2026.
+- **[Solana Swipe](https://github.com/ejaz4/bug-free-guide)**: pay someone by holding your Android phone near theirs, settled on Solana. Team build at the ALFRD Hackathon, Dec 2026. Devnet only, so it's test money for now.
 
 Smaller things: an [IBAN validator](https://github.com/hass-nation/iban-api), a [Linux audio mixer](https://github.com/hass-nation/linux-audio-routing) for PipeWire, and [PC Pet](https://github.com/hass-nation/GenCityFirstYearHack), a planner with a desktop pet.
 
