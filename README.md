@@ -10,6 +10,7 @@ I like building things where you can check the answer: an order book where every
 ### Things I've built
 
 - **[LOB Lab](https://github.com/hass-nation/lob-lab)**: a limit-order-book lab. Matching engine on exact decimals, deterministic replay, execution analytics, and a Gymnasium environment for training execution agents.
+- **[FPGA Trading Infrastructure](https://github.com/hass-nation/fpga-trading-infrastructure)**: a simulated trading system from the exchange down to the hardware. C++20 matching engine, a simulated network, and a SystemVerilog pipeline that ranks arbitrage opportunities, checked bit for bit against the C++. Not run on a real board yet. [Case study](https://hass-nation.github.io/site/work/fpga-trading/).
 - **[Document Intelligence Agent](https://github.com/hass-nation/agentic-rag-and-automated-eval-sys)**: question answering over financial filings full of tables. Hybrid retrieval, reranking, a self-correction loop, and a benchmark showing what each piece is worth.
 - **[Keystone](https://github.com/hass-nation/keystone-agent)**: an agent harness for a long engineering benchmark. It surveys, plans, builds, verifies and repairs, in that order.
 - **[Hadwiger–Nelson](https://github.com/hass-nation/hadwiger-nelson-progress)**: a 509-vertex unit-distance graph that can't be 4-coloured, with a SAT proof to back it up.
